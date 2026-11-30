@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+<defs>
+  <linearGradient id="g" x1="0" x2="1" spreadMethod="reflect">
+    <stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#a855f7"/><stop offset="1" stop-color="#ec4899"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1 0;0 0" dur="5s" repeatCount="indefinite"/>
+  </linearGradient>
+</defs>
+<path fill="#7c3aed" fill-opacity="0.35" d="M0 120 C300 90 600 150 900 120 S1200 90 1200 120 V220 H0Z"><animate attributeName="d" values="M0 120 C300 90 600 150 900 120 S1200 90 1200 120 V220 H0Z;M0 120 C300 150 600 90 900 120 S1200 150 1200 120 V220 H0Z;M0 120 C300 90 600 150 900 120 S1200 90 1200 120 V220 H0Z" dur="8s" repeatCount="indefinite"/></path>
+<path fill="#ec4899" fill-opacity="0.3" d="M0 140 C300 115 600 165 900 140 S1200 115 1200 140 V220 H0Z"><animate attributeName="d" values="M0 140 C300 165 600 115 900 140 S1200 165 1200 140 V220 H0Z;M0 140 C300 115 600 165 900 140 S1200 115 1200 140 V220 H0Z;M0 140 C300 165 600 115 900 140 S1200 165 1200 140 V220 H0Z" dur="10s" repeatCount="indefinite"/></path>
+<path fill="#0e0a1f" fill-opacity="1" d="M0 160 C300 140 600 180 900 160 S1200 140 1200 160 V220 H0Z"><animate attributeName="d" values="M0 160 C300 140 600 180 900 160 S1200 140 1200 160 V220 H0Z;M0 160 C300 180 600 140 900 160 S1200 180 1200 160 V220 H0Z;M0 160 C300 140 600 180 900 160 S1200 140 1200 160 V220 H0Z" dur="7s" repeatCount="indefinite"/></path>
+<text x="600" y="60" text-anchor="middle" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="url(#g)">Thanks for dropping by — let's build something wild.</text>
+<text x="600" y="200" text-anchor="middle" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#a78bfa" letter-spacing="4">✦ SHASHVAT ✦</text>
+</svg>
