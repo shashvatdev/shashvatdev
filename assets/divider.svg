@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24">
-<defs>
-  <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#a855f7" stop-opacity="0"/><stop offset="0.5" stop-color="#a855f7"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></linearGradient>
-  <radialGradient id="dot"><stop offset="0" stop-color="#fff"/><stop offset="0.3" stop-color="#ec4899"/><stop offset="1" stop-color="#ec4899" stop-opacity="0"/></radialGradient>
-</defs>
-<rect y="11" width="1200" height="2" fill="url(#l)"/>
-<ellipse cy="12" rx="60" ry="8" fill="url(#dot)"><animate attributeName="cx" values="-60;1260" dur="3.5s" repeatCount="indefinite"/></ellipse>
-</svg>
